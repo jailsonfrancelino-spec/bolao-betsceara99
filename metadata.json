@@ -1,0 +1,5 @@
+{
+  "name": "bolao betsceara99",
+  "description": "Uma aplicação para amigos criarem um bolão de futebol. Os usuários podem prever os resultados de 8 partidas, e o vencedor com mais pontos ganha o prêmio acumulado. O administrador gerencia as partidas e os resultados.",
+  "requestFramePermissions": []
+}
